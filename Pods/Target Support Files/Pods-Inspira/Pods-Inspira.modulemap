@@ -1,0 +1,6 @@
+framework module Pods_Inspira {
+  umbrella header "Pods-Inspira-umbrella.h"
+
+  export *
+  module * { export * }
+}
